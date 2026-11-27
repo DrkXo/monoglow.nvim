@@ -1,0 +1,61 @@
+# WezTerm color scheme
+# https://wezterm.org/config/appearance.html
+
+[metadata]
+name = "Mono Glow Token"
+author = "wnkz (https://github.com/wnkz)"
+origin_url = "https://github.com/wnkz/monoglow.nvim/raw/main/extras/wezterm/monoglow_token.toml"
+
+[colors]
+background = "#272724"
+foreground = "#c5c1b8"
+cursor_bg = "#c5c1b8"
+cursor_fg = "#272724"
+cursor_border = "#c5c1b8"
+selection_bg = "#3b3a37"
+selection_fg = "#dbd7ce"
+
+ansi = [
+  "#30302c",
+  "#ba0959",
+  "#ed9574",
+  "#b7b4ac",
+  "#a39d94",
+  "#8d8983",
+  "#80b3ac",
+  "#ede9e0",
+]
+
+brights = [
+  "#4e4d48",
+  "#fd1b7c",
+  "#ee9d80",
+  "#dbd7ce",
+  "#b4afa6",
+  "#a8a39c",
+  "#70c6bb",
+  "#ffffff",
+]
+
+[colors.tab_bar]
+background = "#272724"
+
+[colors.tab_bar.active_tab]
+bg_color = "#dbd7ce"
+fg_color = "#1f1f1d"
+
+[colors.tab_bar.inactive_tab]
+bg_color = "#30302c"
+fg_color = "#a39d94"
+
+[colors.tab_bar.inactive_tab_hover]
+bg_color = "#4b4b48"
+fg_color = "#c5c1b8"
+
+[colors.tab_bar.new_tab]
+bg_color = "#30302c"
+fg_color = "#a39d94"
+
+[colors.tab_bar.new_tab_hover]
+bg_color = "#4b4b48"
+fg_color = "#c5c1b8"

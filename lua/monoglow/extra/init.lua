@@ -35,6 +35,7 @@ function M.setup()
     void = " Void",
     lack = " Lack",
     light = " Light",
+    token = " Token",
   }
 
   ---@type string[]

@@ -16,3 +16,5 @@ Part of [monoglow.nvim](https://github.com/wnkz/monoglow.nvim).
    - `monoglow_z.toml` — `config.color_scheme = "Mono Glow"`
    - `monoglow_lack.toml` — `config.color_scheme = "Mono Glow Lack"`
    - `monoglow_void.toml` — `config.color_scheme = "Mono Glow Void"`
+   - `monoglow_light.toml` — `config.color_scheme = "Mono Glow Light"`
+   - `monoglow_token.toml` — `config.color_scheme = "Mono Glow Token"`

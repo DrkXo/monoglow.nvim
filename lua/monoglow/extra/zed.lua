@@ -377,11 +377,12 @@ function M.generate(all_colors)
     void = "Mono Glow Void",
     lack = "Mono Glow Lack",
     light = "Mono Glow Light",
+    token = "Mono Glow Token",
   }
 
   local themes = {}
-  -- Ensure consistent order: z, void, lack, light
-  for _, style in ipairs({ "z", "void", "lack", "light" }) do
+  -- Ensure consistent order: z, void, lack, light, token
+  for _, style in ipairs({ "z", "void", "lack", "light", "token" }) do
     local colors = all_colors[style]
     if colors then
       table.insert(themes, {

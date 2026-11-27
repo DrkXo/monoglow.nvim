@@ -10,4 +10,4 @@ Part of [monoglow.nvim](https://github.com/wnkz/monoglow.nvim).
    ```
    theme = monoglow_z
    ```
-3. Available themes: `monoglow_z`, `monoglow_lack`, `monoglow_void`
+3. Available themes: `monoglow_z`, `monoglow_lack`, `monoglow_void`, `monoglow_light`, `monoglow_token`

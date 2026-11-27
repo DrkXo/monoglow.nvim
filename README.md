@@ -84,11 +84,12 @@ colorscheme monoglow-z
 colorscheme monoglow-lack
 colorscheme monoglow-void
 colorscheme monoglow-light
+colorscheme monoglow-token
 ```
 
 ## 🎨 Palette
 
-> See [PALETTE.md](PALETTE.md) for all styles (z, lack, void, light) with WCAG contrast ratios.
+> See [PALETTE.md](PALETTE.md) for all styles (z, lack, void, light, token) with WCAG contrast ratios.
 
 ## 🪓 Overriding Colors & Highlight Groups
 
@@ -103,8 +104,9 @@ How the highlight groups are calculated:
 For default values of `colors` and `highlights`, please consult the
 [z](lua/monoglow/colors/z.lua),
 [lack](lua/monoglow/colors/lack.lua),
-[void](lua/monoglow/colors/void.lua), and
-[light](lua/monoglow/colors/light.lua) palettes, as well as the
+[void](lua/monoglow/colors/void.lua),
+[light](lua/monoglow/colors/light.lua), and
+[token](lua/monoglow/colors/token.lua) palettes, as well as the
 [base highlights](lua/monoglow/groups/base.lua).
 
 <details open>

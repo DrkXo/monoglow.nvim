@@ -11,4 +11,4 @@ Part of [monoglow.nvim](https://github.com/wnkz/monoglow.nvim).
    ```vim
    colorscheme monoglow-z
    ```
-3. Available colorschemes: `monoglow-z`, `monoglow-lack`, `monoglow-void`
+3. Available colorschemes: `monoglow-z`, `monoglow-lack`, `monoglow-void`, `monoglow-light`, `monoglow-token`

@@ -10,4 +10,4 @@ Part of [monoglow.nvim](https://github.com/wnkz/monoglow.nvim).
    ```
    include monoglow_z.conf
    ```
-3. Available themes: `monoglow_z.conf`, `monoglow_lack.conf`, `monoglow_void.conf`
+3. Available themes: `monoglow_z.conf`, `monoglow_lack.conf`, `monoglow_void.conf`, `monoglow_light.conf`, `monoglow_token.conf`

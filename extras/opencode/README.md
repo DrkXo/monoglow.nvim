@@ -16,7 +16,7 @@ Part of [monoglow.nvim](https://github.com/wnkz/monoglow.nvim).
      "theme": "monoglow-z"
    }
    ```
-3. Available themes: `monoglow-z`, `monoglow-lack`, `monoglow-void`
+3. Available themes: `monoglow-z`, `monoglow-lack`, `monoglow-void`, `monoglow-light`, `monoglow-token`
 
 ## Notes
 

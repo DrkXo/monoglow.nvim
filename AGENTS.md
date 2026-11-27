@@ -5,7 +5,7 @@
 Monochrome Neovim colorscheme with some extras.
 
 ## Project Structure
-- `lua/monoglow/colors/` - Color palettes per style (z, lack, void)
+- `lua/monoglow/colors/` - Color palettes per style (z, lack, void, light, token)
 - `lua/monoglow/groups/` - Highlight definitions (base, treesitter, plugins)
 - `lua/monoglow/extra/` - Generators for external apps (kitty, ghostty, etc.)
 - `extras/` - Generated files (do not edit manually, run `./scripts/build`)

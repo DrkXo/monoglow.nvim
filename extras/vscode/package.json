@@ -32,6 +32,11 @@
         "label": "Mono Glow Light",
         "uiTheme": "vs",
         "path": "./themes/monoglow-light.json"
+      },
+      {
+        "label": "Mono Glow Token",
+        "uiTheme": "vs-dark",
+        "path": "./themes/monoglow-token.json"
       }
     ]
   },
